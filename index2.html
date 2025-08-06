@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>设备状态监控</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>数据展示</h1>
+
+    <section>
+        <h2>激光+雷达数据 (ws_connect_sor)</h2>
+        <pre id="sorDisplay">等待数据...</pre>
+    </section>
+
+    <section>
+        <h2>电力信息 (ws_connect_ele)</h2>
+        <pre id="eleDisplay">等待数据...</pre>
+    </section>
+
+    <section>
+        <h2>Send JSON to ws_connect_act</h2>
+       <textarea id="jsonInput" rows="6" cols="50">
+         {
+            "device": 5,
+            "cmd": 1,
+            "par": 1
+         }
+        </textarea><br>
+        <button onclick="sendToAct()">Send</button>	
+    </section>  
+
+<script src="client2.js"></script>
+</body>
+</html>
